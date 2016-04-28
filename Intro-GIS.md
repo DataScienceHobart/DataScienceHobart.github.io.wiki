@@ -20,17 +20,31 @@
 # Drawings
 
 - objects, attributes, tables
+- object selection, attribute selection
 - multi-part objects, holes/islands
 - editing vertices
 
+QGIS - similar concepts
+
+- layers - Maps!
 - intersection
 
-# Shapefile - the ball and chain of the GIS world
 
-- write from R
+# Shapefile: ball and chain of GIS
+
+- write wrld_simpl from R
 - only points/lines/polygons
 - smash headers
-- multi files
+- multiple files
+
+# Images
+
+- get example ocean colour image
+- manually georeference
+
+- create a map with wrld_simpl
+- explore some projections
+
 
 
 
