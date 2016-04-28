@@ -48,6 +48,12 @@
 - explore some projections
 
 
+# Resources
+
+http://gis.stackexchange.com/questions
+
+http://qgis.org
+
 # Installing QGIS
 
 -OSGeo4W
