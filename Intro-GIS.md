@@ -52,6 +52,8 @@
 
 -OSGeo4W
 
+http://docs.qgis.org/2.6/en/docs/gentle_gis_introduction/
+
 # Manifold 
 
 
