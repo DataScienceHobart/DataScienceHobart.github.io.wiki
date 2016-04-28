@@ -1,21 +1,22 @@
 # Terminology
 
-*  layer
+* drawing
+* layer
 * shapefile
 * vertex
 * coordinate
+* branch / piece / part / hole / island
+* attributes
+* table
 * image
 * raster
 * polygon
 * line
 * point
-* coverage
 * object
 * ~feature~
-* project
-* attribute
-* table
-* branch
+* ~coverage~
+
 
 # Drawings
 
@@ -23,11 +24,6 @@
 - object selection, attribute selection
 - multi-part objects, holes/islands
 - editing vertices
-
-QGIS - similar concepts
-
-- layers - Maps!
-- intersection
 
 
 # Shapefile: ball and chain of GIS
@@ -37,6 +33,12 @@ QGIS - similar concepts
 - smash headers
 - multiple files
 
+# QGIS - similar concepts
+
+- project with layers, created from data sources
+- layers - Maps!
+- intersection
+
 # Images
 
 - get example ocean colour image
@@ -44,7 +46,6 @@ QGIS - similar concepts
 
 - create a map with wrld_simpl
 - explore some projections
-
 
 
 
