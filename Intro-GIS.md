@@ -54,6 +54,9 @@ http://gis.stackexchange.com/questions
 
 http://qgis.org
 
+http://www.gdal.org
+
+
 # Installing QGIS
 
 -OSGeo4W
