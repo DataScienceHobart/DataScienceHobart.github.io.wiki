@@ -48,5 +48,11 @@
 - explore some projections
 
 
+# Installing QGIS
+
+-OSGeo4W
+
+# Manifold 
+
 
 
